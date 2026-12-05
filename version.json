@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "url": "https://raw.githubusercontent.com/NRI12/grok-video-studio-updates/main/files/GrokVideoStudio-1.0.4.zip",
-  "sha256": "cf0c6914122561718b641ebc317f01b3b4c97d49f76ca500c2b807096c8f72bf",
-  "release_notes": "- Sửa lỗi cập nhật trên một số máy (CERTIFICATE_VERIFY_FAILED)\n- Sửa lỗi ảnh trên 10 MB không gửi được: tự thu nhỏ trước khi gửi\n- Tải video nhanh hơn ~7 lần"
+  "version": "1.0.5",
+  "url": "https://github.com/NRI12/grok-video-studio-updates/releases/download/v1.0.5/GrokVideoStudio-1.0.5.zip",
+  "sha256": "3c56083b3ed1c8c5d924df514b0f8b0f6a3dafe05ee3e21a43e7e5131abd3e77",
+  "release_notes": "- Bản thử cập nhật (không có thay đổi tính năng)"
 }
