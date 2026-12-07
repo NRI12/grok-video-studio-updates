@@ -1,6 +1,6 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/NRI12/grok-video-studio-updates/releases/download/v1.0.7/GrokVideoStudio-1.0.7.zip",
-  "sha256": "5aefc374d4ad6819c2166cfe3d878edb874bf63829ffbf003412bdfde6905241",
-  "release_notes": "- Sửa lỗi bot không trả lời video đầu tiên (hết 60s chờ bot): app làm mới trạng thái bot (/cancel) và chờ bot xác nhận trước khi chạy\n- Sau mỗi lần hết giờ, chờ bot làm mới xong mới gửi video tiếp theo"
+  "version": "1.0.8",
+  "url": "https://github.com/NRI12/grok-video-studio-updates/releases/download/v1.0.8/GrokVideoStudio-1.0.8.zip",
+  "sha256": "4afe1b5e15cee5b594cf78d9a32557ff70881d99e0e1e8bc5c824c422ae834b4",
+  "release_notes": "- Sửa lỗi bot không hiện bảng thông số khi chạy bằng tool (hết 60s chờ bot): trước mỗi lượt chạy và sau mỗi job lỗi, app gửi /cancel rồi /start để bot nhận ảnh + kịch bản như khi làm tay"
 }
