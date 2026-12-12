@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "url": "https://github.com/NRI12/grok-video-studio-updates/releases/download/v1.0.10/GrokVideoStudio-1.0.10.zip",
-  "sha256": "2feca916a09c8a6f3fad78832f1f2de8bb415614ec30beb3f59888bf9b8dd137",
-  "release_notes": "- Thời lượng video: thêm lựa chọn \"Mỗi prompt 1 kiểu\" - mỗi prompt được gán 1 thời lượng khác nhau (ngẫu nhiên trong 3s..15s) thay vì cùng 1 thời lượng"
+  "version": "1.0.11",
+  "url": "https://github.com/NRI12/grok-video-studio-updates/releases/download/v1.0.11/GrokVideoStudio-1.0.11.zip",
+  "sha256": "5ab953f25378ee1ea9fe80ce13450d027d46360765824f1230b404c87c5f1524",
+  "release_notes": "- Thời lượng video theo từng prompt: bấm 1 prompt, chọn \"Thời lượng prompt này\" (3s..15s); prompt không đặt riêng dùng \"Thời lượng chung\". Bỏ lựa chọn ngẫu nhiên của bản 1.0.10"
 }
